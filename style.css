@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --font-main: 'Vazirmatn', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-main);
+    direction: rtl;
+    min-height: 100vh;
+
+    background-image: url("images/wallpaper.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+}
