@@ -1,1 +1,210 @@
 
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#172554">
+    <meta name="description" content="نظرسنجی گروه 4BEST کلاس 702">
+
+    <title>نظرسنجی 4BEST | نسل آفتاب</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="app-container">
+
+        <!-- Welcome Screen -->
+        <section class="screen active" id="welcomeScreen">
+
+            <div class="logo-container">
+                <img
+                    src="images/logo.png"
+                    alt="لوگوی گروه 4BEST"
+                    class="logo"
+                >
+            </div>
+
+            <div class="content">
+                <span class="team-label">4BEST • CLASS 702</span>
+
+                <h1>خوش اومدی!</h1>
+
+                <p>
+                    ما ما گروه 4BEST از کلاس ۷۰۲ هستیم؛
+                    اومدیم چند تا سوال ازت بپرسیم،
+                    آماده‌ای؟
+                </p>
+
+                <button class="primary-btn" id="startBtn">
+                    بزن بریم
+                    <span>←</span>
+                </button>
+            </div>
+
+        </section>
+
+
+        <!-- Name Screen -->
+        <section class="screen" id="nameScreen">
+
+            <div class="step-indicator">مرحله ۱ از ۵</div>
+
+            <h2>اسمت چیه؟</h2>
+
+            <p class="description">
+                دوست داریم بدونیم با چه کسی صحبت می‌کنیم!
+            </p>
+
+            <input
+                type="text"
+                id="nameInput"
+                placeholder="اسمت رو اینجا بنویس..."
+                maxlength="50"
+                autocomplete="name"
+            >
+
+            <button class="primary-btn" id="nameNextBtn">
+                مرحله بعد
+            </button>
+
+        </section>
+
+
+        <!-- Class Screen -->
+        <section class="screen" id="classScreen">
+
+            <div class="step-indicator">مرحله ۲ از ۵</div>
+
+            <h2>کلاس چندمی؟</h2>
+
+            <p class="description">
+                کلاس خودت رو انتخاب کن.
+            </p>
+
+            <div class="options-grid" id="classOptions">
+
+                <button class="option-btn" data-value="۷۰۱">
+                    ۷۰۱
+                </button>
+
+                <button class="option-btn" data-value="۷۰۲">
+                    ۷۰۲
+                </button>
+
+                <button class="option-btn" data-value="۷۰۳">
+                    ۷۰۳
+                </button>
+
+            </div>
+
+            <button class="primary-btn" id="classNextBtn">
+                مرحله بعد
+            </button>
+
+        </section>
+
+
+        <!-- Sport Screen -->
+        <section class="screen" id="sportScreen">
+
+            <div class="step-indicator">مرحله ۳ از ۵</div>
+
+            <h2>کدوم ورزش رو بیشتر دوست داری؟</h2>
+
+            <p class="description">
+                یکی از گزینه‌های زیر رو انتخاب کن.
+            </p>
+
+            <div class="options-grid" id="sportOptions">
+
+                <button class="option-btn" data-value="فوتسال">
+                    ⚽ فوتسال
+                </button>
+
+                <button class="option-btn" data-value="والیبال">
+                    🏐 والیبال
+                </button>
+
+                <button class="option-btn" data-value="تنیس">
+                    🎾 تنیس
+                </button>
+
+                <button class="option-btn" data-value="ایر هاکی">
+                    🏒 ایر هاکی
+                </button>
+
+                <button class="option-btn full-width" data-value="other">
+                    ✏️ اینجا نیست، خودم می‌خوام بنویسم
+                </button>
+
+            </div>
+
+            <div id="customSportContainer" hidden>
+                <input
+                    type="text"
+                    id="customSportInput"
+                    placeholder="اسم ورزش موردنظرت..."
+                    maxlength="60"
+                >
+            </div>
+
+            <button class="primary-btn" id="sportNextBtn">
+                مرحله بعد
+            </button>
+
+        </section>
+
+
+        <!-- Reason Screen -->
+        <section class="screen" id="reasonScreen">
+
+            <div class="step-indicator">مرحله ۴ از ۵</div>
+
+            <h2>چرا این ورزش رو دوست داری؟</h2>
+
+            <p class="description">
+                دوست داریم دلیل انتخابت رو بدونیم.
+            </p>
+
+            <textarea
+                id="reasonInput"
+                placeholder="اینجا برامون بنویس..."
+                maxlength="1000"
+                rows="5"
+            ></textarea>
+
+            <button class="primary-btn" id="submitBtn">
+                ثبت پاسخ‌ها
+            </button>
+
+        </section>
+
+
+        <!-- Success Screen -->
+        <section class="screen" id="successScreen">
+
+            <div class="success-icon">🎉</div>
+
+            <h1>ممنونم ازت <span id="finalName"></span>!</h1>
+
+            <p>
+                با جواب دادنت به بهتر شدن زنگ ورزش کمک کردی ❤️
+            </p>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
+
